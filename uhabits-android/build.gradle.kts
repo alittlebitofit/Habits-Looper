@@ -40,7 +40,7 @@ kotlin {
 }
 
 android {
-    namespace = "org.isoron.uhabits"
+    namespace = "org.isoron.uhabits.contri"
     compileSdk = 36
 
     defaultConfig {
